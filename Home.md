@@ -38,4 +38,4 @@
 
 ### Архитектура приложения
 
-![Diagram][url=https://ibb.co/dNqfSx][img]https://preview.ibb.co/fuQEnx/Diagram.png[/img][/url]
+![Diagram](https://preview.ibb.co/fuQEnx/Diagram.png)
